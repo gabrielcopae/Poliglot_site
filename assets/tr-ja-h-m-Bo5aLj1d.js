@@ -1,0 +1,1 @@
+var e=[`La fila M まみむめも`,`Añades las sílabas ma, mi, mu, me, mo.`,`ma`,`mu`,`mo`,`melocotón`,`insecto`];export{e as default};

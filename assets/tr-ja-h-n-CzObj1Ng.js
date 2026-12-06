@@ -1,0 +1,1 @@
+var e=[`La ligne N なにぬねの`,`Tu ajoutes les syllabes na, ni, nu, ne, no.`,`na`,`ni`,`no`];export{e as default};

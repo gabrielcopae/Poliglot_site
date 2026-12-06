@@ -1,0 +1,1 @@
+var e=[`Die M-Reihe まみむめも`,`Du lernst die Silben ma, mi, mu, me, mo dazu.`,`ma`,`mu`,`mo`,`Pfirsich`,`Insekt`];export{e as default};

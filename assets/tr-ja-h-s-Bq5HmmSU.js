@@ -1,0 +1,1 @@
+var e=[`The S row さしすせそ`,`You add the syllables sa, shi, su, se, so.`,`sa`,`shi`,`so`,`An exception: し = shi`,`し isn’t read “si” but “shi” (as in “she”).`,`The vowel u is barely heard after s: です sounds almost like “des”.`];export{e as default};
