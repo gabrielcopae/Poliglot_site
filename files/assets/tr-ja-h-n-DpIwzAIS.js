@@ -1,0 +1,1 @@
+var e=[`Die N-Reihe なにぬねの`,`Du lernst die Silben na, ni, nu, ne, no dazu.`,`na`,`ni`,`no`];export{e as default};

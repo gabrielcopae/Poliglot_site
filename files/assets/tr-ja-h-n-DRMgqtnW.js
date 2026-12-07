@@ -1,0 +1,1 @@
+var e=[`La fila N なにぬねの`,`Añades las sílabas na, ni, nu, ne, no.`,`na`,`ni`,`no`];export{e as default};

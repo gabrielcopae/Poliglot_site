@@ -1,0 +1,1 @@
+var e=[`The N row なにぬねの`,`You add the syllables na, ni, nu, ne, no.`,`na`,`ni`,`no`];export{e as default};

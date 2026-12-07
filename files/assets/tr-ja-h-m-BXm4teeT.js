@@ -1,0 +1,1 @@
+var e=[`La ligne M まみむめも`,`Tu ajoutes les syllabes ma, mi, mu, me, mo.`,`ma`,`mu`,`mo`,`pêche (fruit)`,`insecte`];export{e as default};

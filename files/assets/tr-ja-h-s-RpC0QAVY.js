@@ -1,0 +1,1 @@
+var e=[`La ligne S さしすせそ`,`Tu ajoutes les syllabes sa, shi, su, se, so.`,`sa`,`shi`,`so`,`Une exception : し = shi`,`し ne se lit pas « si », mais « chi », comme dans « chiffre » (écrit shi).`,`Le u se fait à peine entendre après s : です se prononce presque « dess ».`];export{e as default};

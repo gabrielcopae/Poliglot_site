@@ -1,0 +1,1 @@
+var e=[`The M row まみむめも`,`You add the syllables ma, mi, mu, me, mo.`,`ma`,`mu`,`mo`,`peach`,`insect`];export{e as default};

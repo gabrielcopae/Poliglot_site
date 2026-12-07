@@ -1,0 +1,1 @@
+var e=[`Rândul N なにぬねの`,`Adaugi silabele na, ni, nu, ne, no.`,`na`,`ni`,`no`];export{e as default};

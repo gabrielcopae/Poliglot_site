@@ -1,0 +1,1 @@
+var e=[`Rândul S さしすせそ`,`Adaugi silabele sa, shi, su, se, so.`,`sa`,`shi`,`so`,`O excepție: し = shi`,`し nu se citește „si”, ci „și” (scris shi).`,`Vocala u se aude foarte slab după s: です se aude aproape „des”.`];export{e as default};

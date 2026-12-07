@@ -1,0 +1,1 @@
+var e=[`La riga N なにぬねの`,`Aggiungi le sillabe na, ni, nu, ne, no.`,`na`,`ni`,`no`];export{e as default};
