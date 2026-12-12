@@ -1,0 +1,1 @@
+var e=[`The T row たちつてと`,`You add the syllables ta, chi, tsu, te, to.`,`ta`,`chi`,`tsu`,`to`,`down / below`,`Two exceptions: ち and つ`,`ち = chi, read like “chee” in “cheese”.`,`つ = tsu, read like the “ts” in “cats” followed by u.`];export{e as default};

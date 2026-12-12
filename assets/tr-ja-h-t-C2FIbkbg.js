@@ -1,0 +1,1 @@
+var e=[`Die T-Reihe たちつてと`,`Du lernst die Silben ta, chi, tsu, te, to dazu.`,`ta`,`chi`,`tsu`,`to`,`unten / unter`,`Zwei Ausnahmen: ち und つ`,`ち = chi, gesprochen „tschi“ wie in „Tschüss“.`,`つ = tsu, gesprochen wie „zu“ im Deutschen.`];export{e as default};

@@ -1,0 +1,1 @@
+var e=[`Rândul M まみむめも`,`Adaugi silabele ma, mi, mu, me, mo.`,`ma`,`mu`,`mo`,`piersică`,`insectă`];export{e as default};

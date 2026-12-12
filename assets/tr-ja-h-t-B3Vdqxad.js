@@ -1,0 +1,1 @@
+var e=[`Rândul T たちつてと`,`Adaugi silabele ta, chi, tsu, te, to.`,`ta`,`chi`,`tsu`,`to`,`jos / sub`,`Două excepții: ち și つ`,`ち = chi, se citește „ci” ca în „cină”.`,`つ = tsu, se citește „țu”.`];export{e as default};

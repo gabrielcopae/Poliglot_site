@@ -1,0 +1,1 @@
+var e=[`La riga M まみむめも`,`Aggiungi le sillabe ma, mi, mu, me, mo.`,`ma`,`mu`,`mo`,`pesca (frutto)`,`insetto`];export{e as default};
